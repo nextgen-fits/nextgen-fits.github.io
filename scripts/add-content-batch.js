@@ -54,7 +54,7 @@ function articleSchema(article) {
         datePublished: ISO_DATE,
         dateModified: ISO_DATE,
         isAccessibleForFree: true,
-        author: { '@type': 'Organization', name: 'NextGen Editorial Desk', url: `${SITE}/about.html` },
+        author: { '@type': 'Person', name: 'Yuri Zhang', url: `${SITE}/about.html#yuri-zhang` },
         publisher: { '@type': 'Organization', name: 'NextGen Essentials', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/images/web-app-manifest-512x512.png` } },
         articleSection: article.categoryLabel,
         wordCount: words(articleText(article))
@@ -134,7 +134,7 @@ function renderArticle(article) {
       <span class="guide-kicker">${esc(article.kicker)}</span>
       <h1>${esc(article.title)}</h1>
       <p class="guide-dek">${esc(article.summary)}</p>
-      <p class="guide-byline">By NextGen Editorial Desk · Published ${DISPLAY_DATE} · Research-based guide</p>
+      <p class="guide-byline">By <a href="${SITE}/about.html#yuri-zhang" rel="author">Yuri Zhang</a> · Published ${DISPLAY_DATE} · Research-based guide</p>
     </header>
     <figure class="guide-hero"><img src="${esc(article.hero)}" alt="${esc(article.heroAlt)}" width="1536" height="1024" loading="eager" fetchpriority="high"><figcaption>Editorial placeholder image for this guide. It can be replaced later with original product photography using the same filename.</figcaption></figure>
     <div class="guide-grid">

@@ -1,0 +1,21 @@
+# NextGen Essentials
+
+> NextGen Essentials (nxgenpicks.com) is an Amazon-affiliate buying-guide site covering everyday watches, minimalist desk gear, and menswear. Guides compare specifications, dimensions, and trade-offs to help readers choose products for small desks, daily wear, and capsule wardrobes.
+
+Editor: Yuri Zhang — https://nxgenpicks.com/about.html#yuri-zhang
+
+Disclosure: NextGen Essentials participates in the Amazon Services LLC Associates Program. Product links on this site are affiliate links, and the site earns commissions from qualifying purchases made through them.
+
+## Main sections
+
+- [Watches](https://nxgenpicks.com/watches.html): everyday watch guides and comparisons
+- [Desk Gear](https://nxgenpicks.com/gear.html): minimalist desk gear and monitor guides
+- [Apparel](https://nxgenpicks.com/apparel.html): menswear and capsule wardrobe guides
+- [Shop](https://nxgenpicks.com/shop.html): the full list of product picks
+- [Articles](https://nxgenpicks.com/articles.html): all guides on the site
+- [About](https://nxgenpicks.com/about.html): who runs the site and how guides are researched
+
+## Key guides
+
+- [Best Minimalist Monitors for a Clean Desk Setup](https://nxgenpicks.com/gear/minimalist-monitor-setup.html): a specification comparison of five minimalist monitors by stand depth, USB-C, and price
+- [A Minimalist Desk Setup That Actually Works: 3 Small Rooms, 3 Real Routines](https://nxgenpicks.com/gear/minimalist-desk-setup-ideas.html): three small-room desk layouts, what changed in each, and what each route costs
