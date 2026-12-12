@@ -1,6 +1,6 @@
 # NextGen Essentials
 
-> NextGen Essentials (nxgenpicks.com) is an Amazon-affiliate buying-guide site covering everyday watches, minimalist desk gear, and menswear. Guides compare specifications, dimensions, and trade-offs to help readers choose products for small desks, daily wear, and capsule wardrobes.
+> NextGen Essentials (nxgenpicks.com) is an Amazon-affiliate buying-guide site covering minimalist desk setups, computer monitors, everyday watches, and heavyweight menswear. Guides compare published manufacturer specifications, physical dimensions, port limits, and trade-offs to help readers choose products for small desks, daily wear, and capsule wardrobes.
 
 Editor: Yuri Zhang — https://nxgenpicks.com/about.html#yuri-zhang
 
@@ -8,14 +8,38 @@ Disclosure: NextGen Essentials participates in the Amazon Services LLC Associate
 
 ## Main sections
 
-- [Watches](https://nxgenpicks.com/watches.html): everyday watch guides and comparisons
-- [Desk Gear](https://nxgenpicks.com/gear.html): minimalist desk gear and monitor guides
-- [Apparel](https://nxgenpicks.com/apparel.html): menswear and capsule wardrobe guides
-- [Shop](https://nxgenpicks.com/shop.html): the full list of product picks
-- [Articles](https://nxgenpicks.com/articles.html): all guides on the site
-- [About](https://nxgenpicks.com/about.html): who runs the site and how guides are researched
+- [Desk Gear & Monitors](https://nxgenpicks.com/gear.html): minimalist monitor, USB-C dock, and small-desk buying guides
+- [Watches](https://nxgenpicks.com/watches.html): everyday automatic, solar, field, and digital watch guides
+- [Menswear](https://nxgenpicks.com/apparel.html): heavyweight tees, workwear, and capsule wardrobe guides
+- [Top Picks / Shop](https://nxgenpicks.com/shop.html): curated product picks with model specs and pros/cons
+- [All Guides](https://nxgenpicks.com/articles.html): complete directory of buying guides and troubleshooting articles
+- [About & Methodology](https://nxgenpicks.com/about.html): editorial standards, source verification, and research boundaries
 
-## Key guides
+## Interactive tools
 
-- [Best Minimalist Monitors for a Clean Desk Setup](https://nxgenpicks.com/gear/minimalist-monitor-setup.html): a specification comparison of five minimalist monitors by stand depth, USB-C, and price
-- [A Minimalist Desk Setup That Actually Works: 3 Small Rooms, 3 Real Routines](https://nxgenpicks.com/gear/minimalist-desk-setup-ideas.html): three small-room desk layouts, what changed in each, and what each route costs
+- [Desk Depth & Monitor Size Calculator](https://nxgenpicks.com/gear/desk-depth-monitor-size-calculator.html): calculates recommended monitor size (24" vs 27" vs 32"), viewing distance, keyboard clearance, and OS scaling from desk depth and stand/arm offset
+
+## Core desk & monitor guides
+
+- [5 Best Minimalist Monitors for a Clean Desk Setup (2026)](https://nxgenpicks.com/gear/minimalist-monitor-setup.html): spec-verified comparison of Dell S2725QS, ASUS ProArt PA279CRV, Dell P2425H, Amazon Basics 24" 100Hz, and LG 27US500-W by stand depth, USB-C wattage, and price band
+- [Best Monitors for Small Desks (2026)](https://nxgenpicks.com/gear/best-monitors-for-small-desks-2026.html): compact monitor recommendations prioritized by baseplate depth and ergonomic clearance
+- [Amazon Basics 24-Inch 100Hz Monitor Review](https://nxgenpicks.com/gear/amazon-basics-24-inch-monitor-review.html): spec breakdown of ASIN B0CP7TRZWR compared against BenQ GW2490 and Dell P2425H
+- [ASUS ProArt PA279CRV Review](https://nxgenpicks.com/gear/asus-proart-pa279crv-review.html): 27-inch 4K 96W USB-C monitor analysis for MacBook and ultrabook one-cable setups
+- [Dell U2725QE Review](https://nxgenpicks.com/gear/dell-u2725qe-review.html): 27-inch 4K 120Hz Thunderbolt hub monitor checks and port trade-offs
+- [24-Inch vs 27-Inch Monitor for Productivity](https://nxgenpicks.com/gear/24-inch-vs-27-inch-monitor-productivity.html): desk depth, pixel density, and window-layout comparison
+- [27-Inch 4K vs QHD Monitor for Productivity](https://nxgenpicks.com/gear/27-inch-4k-vs-qhd-monitor-productivity.html): text clarity, macOS HiDPI vs Windows scaling, and bandwidth trade-offs
+- [USB-C Monitor vs Dock: One-Cable Setup Guide](https://nxgenpicks.com/gear/usb-c-monitor-vs-dock-one-cable-setup.html): when a built-in monitor hub replaces a separate Thunderbolt/USB-C dock
+- [Monitor Arm vs Stock Stand on a Shallow Desk](https://nxgenpicks.com/gear/monitor-arm-vs-stand-shallow-desk.html): desk-depth recovery, VESA weight limits, and clamp clearance checks
+- [USB-C Monitor No Signal Troubleshooting](https://nxgenpicks.com/gear/usb-c-monitor-no-signal.html): DisplayPort Alt Mode, cable rating, and laptop port diagnostic steps
+
+## Core watch guides
+
+- [Best Automatic Watches Under $200](https://nxgenpicks.com/watches/best-first-automatic-watch-under-200.html): budget-honest comparison of entry mechanical watches and total ownership costs
+- [G-SHOCK DW-5600BB vs GW-M5610U](https://nxgenpicks.com/watches/best-g-shock-square-dw5600bb-vs-gwm5610u.html): negative display vs Tough Solar + Multi-Band 6 comparison with exact Casio dimensions
+- [Best Everyday Tool & Field Watches (2026)](https://nxgenpicks.com/watches/best-everyday-tool-field-watches-2026.html): practical field and tool watch picks across quartz, solar, and automatic movements
+- [NH36 vs 4R36 Movement Difference](https://nxgenpicks.com/watches/nh36-vs-4r36-difference.html): technical comparison of Seiko's 4R36 and SII/TMI NH36 mechanical movements
+
+## Core menswear guides
+
+- [Best Heavyweight T-Shirts Under $40 (2026)](https://nxgenpicks.com/apparel/best-heavyweight-tshirts-under-40.html): fabric GSM, collar structure, and fit comparison for Carhartt K87, Comfort Colors 1717, and Hanes Beefy-T
+- [Casual Office Capsule Wardrobe for Men](https://nxgenpicks.com/apparel/casual-office-capsule-wardrobe-men.html): versatile workwear and office basics with sizing and layering notes
