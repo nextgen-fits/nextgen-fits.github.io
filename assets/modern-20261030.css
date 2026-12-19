@@ -68,6 +68,13 @@ html body.nx-site {
   --mag-soft:#eae5da!important;
   --mag-green:#1b4965!important;
   --mag-accent:#1b4965!important;
+  --pick-paper:#f5f2eb!important;
+  --pick-ink:#1b1d1a!important;
+  --pick-muted:#3f423c!important;
+  --pick-line:#d5cfc2!important;
+  --pick-accent:#1b4965!important;
+  --mg-accent:#1b4965!important;
+  --pg-accent:#1b4965!important;
   background:#f5f2eb!important;
   color:#1b1d1a!important;
 }
@@ -111,14 +118,39 @@ html body.nx-site.modern-home .comparison-band {
   border-color:#d5cfc2!important;
 }
 html body.nx-site :is(.mag-summary,.answer-box,.rg-answer,.pg-answer,.qg-answer,.bg-answer,.rf-answer,.calc-verdict) {
-  background:#eaf0f4!important;
-  border:1px solid #c5d5e0!important;
+  background:#efeae0!important;
+  border:1px solid #d5cfc2!important;
   border-left:3px solid #1b4965!important;
-  color:#1e313e!important;
+  color:#1f2421!important;
 }
 html body.nx-site :is(.mag-summary,.answer-box,.rg-answer,.pg-answer,.qg-answer,.bg-answer,.rf-answer,.calc-verdict)>:is(strong,h2,h3) {
   color:#1b4965!important;
 }
+/* Patch remaining page-specific accents, warm surfaces, and calculator table button */
+html body.nx-site :is(.shop-kicker,.shop-hero h1 em,.shop-tile>span,.shop-guide-shortcut,.shop-revisit-link,.pick-eyebrow,.pg-breadcrumb a,.calc-val,.nx-inquiry summary>span[aria-hidden]) {
+  color:#1b4965!important;
+}
+html body.nx-site .nx-inquiry summary strong { margin-right:8px; }
+html body.nx-site .shop .shop-button {
+  background:#1b4965!important;
+  border-color:#1b4965!important;
+  color:#ffffff!important;
+}
+html body.nx-site .shop .shop-button:hover {
+  background:#123347!important;
+  border-color:#123347!important;
+}
+html body.nx-site :is(.shop .shop-revisit,.nx-tool-callout,.pick-guide-module,.pick-home-band) {
+  background:#ebe6dc!important;
+  border-color:#d5cfc2!important;
+}
+html body.nx-site :is(.mg-procon>div,.mg-rule,.mg-review,.mg-dimensions,.calc-metric) {
+  background:#f6f3ec!important;
+  border-color:#d5cfc2!important;
+}
+html body.nx-site .mg-check { border-left-color:#1b4965!important; }
+html body.nx-site .calc-range { accent-color:#1b4965!important; }
+html body.nx-site .calc-table .calc-btn { white-space:nowrap!important; }
 html body.nx-site :is(.story-card,.mag-story-card,.product,.comparison-stage,.home-topic-card,.mag-prose,.mag-feature-photo,.guide-shell,.rg,.pg,.qg,.rf,.bg-page,.rf-product,.rg-product,.qg-product,.bg-product,.pick-mini,.wk-product,.su-form,.su-step,.calc-panel,.calc-section,.calc-pick-card,.nx-qp-card,.shop .pick-card:not([hidden]),.shop-hero-copy) {
   background:#ffffff!important;
   border-color:#d5cfc2!important;
